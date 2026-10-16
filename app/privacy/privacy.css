@@ -102,6 +102,16 @@ body:has(.legal)::after { display: none; }
 
 .legal-main li { margin: 0 0 8px; }
 
+.legal-main li strong {
+  color: var(--bone);
+  font-weight: 600;
+}
+
+.legal-main em {
+  font-style: italic;
+  color: rgba(242, 235, 221, 0.85);
+}
+
 .legal-mail {
   color: var(--gold-hi);
   text-decoration: none;

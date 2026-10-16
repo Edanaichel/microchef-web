@@ -105,12 +105,15 @@ export default function PrivacyPage() {
         <h2>Contact &amp; support</h2>
         <p>
           For account help, privacy questions, coach issues, or anything else —
-          reach out to support. We read every message.
-        </p>
-        <p>
+          see our{" "}
+          <a className="legal-mail" href="/support">
+            Support
+          </a>{" "}
+          page or email{" "}
           <a className="legal-mail" href="mailto:Support@microchef.app">
             Support@microchef.app
           </a>
+          . We read every message.
         </p>
 
         <p className="legal-company">
