@@ -15,7 +15,7 @@ export default function SupportPage() {
           <img src="/images/logo.webp" alt="" />
           Microchef
         </a>
-        <a href="/">Back to the film</a>
+        <a href="/">Back to home</a>
       </header>
 
       <main className="legal-main">
